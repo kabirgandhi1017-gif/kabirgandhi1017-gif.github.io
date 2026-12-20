@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kabir Gandhi</title>
+<meta name="description" content="Kabir Gandhi: Politics & IR at UCL. Startups, AI tools, and films made in code.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grid-bg" aria-hidden="true"></div>
+<div class="glow" aria-hidden="true"></div>
+
+<header class="nav">
+  <a href="#top" class="logo">kg<span class="blink">_</span></a>
+  <nav>
+    <a href="#work">work</a>
+    <a href="#experience">experience</a>
+    <a href="#interests">interests</a>
+    <a href="#contact">contact</a>
+  </nav>
+  <button class="text-btn mono" id="pauseMotion">Pause motion</button>
+  <button class="kbd-btn" id="openPalette" aria-label="Open command menu"><kbd>⌘</kbd><kbd>K</kbd></button>
+</header>
+
+<!-- INTRO: scroll-driven particle field -->
+<section class="intro" id="intro" aria-label="Intro animation">
+  <div class="intro-sticky">
+    <canvas id="field" aria-hidden="true"></canvas>
+    <div class="story">
+      <p data-from="-0.1" data-to="0.17">Fascinated by AI and tech.</p>
+      <p data-from="0.22" data-to="0.46">I spend my time around the people<br>trying to change it.</p>
+      <p data-from="0.52" data-to="0.74">And I make things of my own.</p>
+      <p class="mono sig" data-from="0.76" data-to="0.97">kabir gandhi · london</p>
+    </div>
+    <a href="#top" class="skip mono">skip intro ↓</a>
+    <div class="scroll-hint mono">scroll</div>
+  </div>
+</section>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <p class="mono dim">~/kabir-gandhi <span class="accent">main</span> $ whoami</p>
+    <h1>Kabir Gandhi</h1>
+    <p class="typed mono"><span id="typed"></span><span class="caret"></span></p>
+    <p class="lead">
+      Politics &amp; International Relations at UCL. Treasurer of UCL Entrepreneurs.
+      I'm interested in startups, venture and where AI meets policy, and I make
+      short product films in code.
+    </p>
+    <div class="status mono">
+      <span class="dot"></span> London · open to summer 2027 roles in startups &amp; VC
+    </div>
+    <div class="cta">
+      <a class="btn primary" href="#work">See work →</a>
+      <a class="btn" href="kabir-gandhi-cv.pdf" target="_blank" rel="noopener">CV.pdf ↗</a>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section id="work" class="section">
+    <div class="section-head">
+      <span class="mono dim">01</span>
+      <h2>Work</h2>
+      <p class="mono dim">// films &amp; demos. Hover to preview, click to watch.</p>
+    </div>
+
+    <div class="videos">
+      <article class="vcard feature" data-src="videos/rest-in-tabs.mp4">
+        <div class="vwrap"><video src="videos/rest-in-tabs.mp4#t=1" muted loop playsinline preload="metadata"></video><span class="play">▶</span></div>
+        <div class="vmeta">
+          <h3>Rest in Tabs</h3>
+          <p>Spec launch film for Turnstone (YC W26), a Mac app that turns your files, mail and meetings into one shared brain for AI agents.</p>
+          <p class="tags mono"><span>Remotion</span><span>ElevenLabs</span><span>Motion design</span></p>
+        </div>
+      </article>
+
+      <article class="vcard" data-src="videos/launch-explainer.mp4">
+        <div class="vwrap"><video src="videos/launch-explainer.mp4#t=1" muted loop playsinline preload="metadata"></video><span class="play">▶</span></div>
+        <div class="vmeta">
+          <h3>Turnstone: launch explainer</h3>
+          <p>Product walkthrough rebuilt from the real app UI.</p>
+          <p class="tags mono"><span>Remotion</span><span>Voiceover</span></p>
+        </div>
+      </article>
+
+      <article class="vcard" data-src="videos/twenty-a-day.mp4">
+        <div class="vwrap"><video src="videos/twenty-a-day.mp4#t=1" muted loop playsinline preload="metadata"></video><span class="play">▶</span></div>
+        <div class="vmeta">
+          <h3>Turnstone: 20 a Day</h3>
+          <p>Short-form spot for social.</p>
+          <p class="tags mono"><span>Short-form</span></p>
+        </div>
+      </article>
+
+      <article class="vcard" data-src="videos/keep-going.mp4">
+        <div class="vwrap"><video src="videos/keep-going.mp4#t=1" muted loop playsinline preload="metadata"></video><span class="play">▶</span></div>
+        <div class="vmeta">
+          <h3>Turnstone: Keep Going</h3>
+          <p>Short-form spot for social.</p>
+          <p class="tags mono"><span>Short-form</span></p>
+        </div>
+      </article>
+
+      <article class="vcard" data-src="videos/insource-demo.mp4">
+        <div class="vwrap"><video src="videos/insource-demo.mp4#t=1" muted loop playsinline preload="metadata"></video><span class="play">▶</span></div>
+        <div class="vmeta">
+          <h3>Insource: product demo</h3>
+          <p>Demo video.</p>
+          <p class="tags mono"><span>Demo</span></p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <div class="section-head">
+      <span class="mono dim">02</span>
+      <h2>Experience</h2>
+      <p class="mono dim">// git log --oneline</p>
+    </div>
+
+    <ol class="log">
+      <li>
+        <span class="hash mono">2025 → now</span>
+        <div>
+          <h3>UCL Entrepreneurs <span class="dim">· Treasurer</span></h3>
+          <p>Run the finances of one of London's largest student entrepreneurship societies. 120+ events connecting students with founders, investors and operators. Programme Associate for the Hult Prize.</p>
+        </div>
+      </li>
+      <li>
+        <span class="hash mono">2025 → now</span>
+        <div>
+          <h3>UCL Economics &amp; Finance Society <span class="dim">· Mentorship Executive</span></h3>
+          <p>Co-design and run the society's mentorship programme.</p>
+        </div>
+      </li>
+      <li>
+        <span class="hash mono">Aug–Sep 2026</span>
+        <div>
+          <h3>Bhag Club <span class="dim">· Growth &amp; Partnerships Intern</span></h3>
+          <p>Brand partnerships for a fast-growing running community (1,000+ members) with Puma, Tommy Hilfiger, MuscleBlaze and others, from first email to on-ground activation.</p>
+        </div>
+      </li>
+      <li>
+        <span class="hash mono">Jun–Aug 2026</span>
+        <div>
+          <h3>Deloitte <span class="dim">· Tax Intern</span></h3>
+          <p>Direct tax compliance and reconciliations for 15+ corporate clients; Excel reporting for senior stakeholders.</p>
+        </div>
+      </li>
+      <li>
+        <span class="hash mono">2023–2024</span>
+        <div>
+          <h3>Young Entrepreneurs' Conference <span class="dim">· Executive Director</span></h3>
+          <p>Led the team behind The Doon School's flagship business conference (500+ delegates). Editor-in-Chief of <em>The Econocrat</em>.</p>
+        </div>
+      </li>
+    </ol>
+
+    <div class="edu">
+      <div><p class="mono dim">education</p><p>BSc Politics &amp; International Relations, UCL <span class="dim">· 2025–2028</span></p><p>IB Diploma, The Doon School <span class="dim">· 40/45</span></p></div>
+      <div><p class="mono dim">stack</p><p class="tags mono"><span>Claude Code</span><span>Remotion</span><span>Higgsfield</span><span>ElevenLabs</span><span>Excel</span></p></div>
+      <div><p class="mono dim">languages</p><p>English · Hindi · German (B1)</p></div>
+    </div>
+  </section>
+
+  <!-- INTERESTS -->
+  <section id="interests" class="section">
+    <div class="section-head">
+      <span class="mono dim">03</span>
+      <h2>Interests</h2>
+      <p class="mono dim">// what I read about and do</p>
+    </div>
+    <div class="interests">
+      <div class="icard"><span class="mono accent">startups.vc</span><p>How early-stage companies get built and funded, especially in London.</p></div>
+      <div class="icard"><span class="mono accent">ai.tools</span><p>Building with AI: agents, video, voice. Most of this site's work was made that way.</p></div>
+      <div class="icard"><span class="mono accent">political.economy</span><p>Policy, geopolitics and development. Where government and technology meet.</p></div>
+      <div class="icard"><span class="mono accent">writing</span><p>Economic journalism, from <em>The Econocrat</em> to policy briefs.</p></div>
+      <div class="icard"><span class="mono accent">football</span><p>Full Colours at school; still playing.</p></div>
+      <div class="icard"><span class="mono accent">mountains</span><p>Himalayan treks: Kedarkantha, Chandrashila, Kush Kalyan.</p></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact">
+    <p class="mono dim">$ ./contact.sh</p>
+    <h2>Say hi.</h2>
+    <p class="lead">Best way to reach me is email or LinkedIn.</p>
+    <div class="cta">
+      <a class="btn primary" href="mailto:kabirgandhi1017@gmail.com">kabirgandhi1017@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn" href="kabir-gandhi-cv.pdf" target="_blank" rel="noopener">CV.pdf ↗</a>
+    </div>
+  </section>
+</main>
+
+<footer class="mono dim">
+  <span>© 2026 Kabir Gandhi</span>
+  <span>built with Claude Code · <span id="clock"></span> London</span>
+</footer>
+
+<!-- video lightbox -->
+<div class="lightbox" id="lightbox" hidden>
+  <button class="close mono" id="lbClose" aria-label="Close">esc ✕</button>
+  <video id="lbVideo" controls playsinline></video>
+</div>
+
+<!-- command palette -->
+<div class="palette" id="palette" hidden>
+  <div class="pbox">
+    <input id="pInput" class="mono" placeholder="Type a command…" autocomplete="off">
+    <ul id="pList"></ul>
+  </div>
+</div>
+
+<script src="intro.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
