@@ -1,9 +1,9 @@
 // typing effect
 const lines = [
-  "politics & IR @ UCL",
-  "treasurer, UCL Entrepreneurs",
-  "making product films in code",
-  "into startups, VC & AI policy",
+  "Politics & IR at UCL",
+  "Treasurer, UCL Entrepreneurs",
+  "Making product films in code",
+  "Into startups, VC & AI policy",
 ];
 const typedEl = document.getElementById("typed");
 let li = 0, ci = 0, deleting = false;
@@ -57,18 +57,18 @@ const palette = document.getElementById("palette");
 const pInput = document.getElementById("pInput");
 const pList = document.getElementById("pList");
 const commands = [
-  { label: "go to work", k: "01", run: () => location.hash = "work" },
-  { label: "go to experience", k: "02", run: () => location.hash = "experience" },
-  { label: "go to interests", k: "03", run: () => location.hash = "interests" },
-  { label: "open CV", k: "pdf", run: () => window.open("kabir-gandhi-cv.pdf", "_blank") },
-  { label: "copy email", k: "@", run: () => navigator.clipboard.writeText("kabirgandhi1017@gmail.com") },
-  { label: "send email", k: "mail", run: () => location.href = "mailto:kabirgandhi1017@gmail.com" },
-  { label: "back to top", k: "↑", run: () => scrollTo({ top: 0 }) },
+  { label: "Go to Work", k: "01", run: () => location.hash = "work" },
+  { label: "Go to Experience", k: "02", run: () => location.hash = "experience" },
+  { label: "Go to Interests", k: "03", run: () => location.hash = "interests" },
+  { label: "Open CV", k: "pdf", run: () => window.open("kabir-gandhi-cv.pdf", "_blank") },
+  { label: "Copy email", k: "@", run: () => navigator.clipboard.writeText("kabirgandhi1017@gmail.com") },
+  { label: "Send email", k: "mail", run: () => location.href = "mailto:kabirgandhi1017@gmail.com" },
+  { label: "Back to top", k: "↑", run: () => scrollTo({ top: 0 }) },
 ];
 let active = 0, shown = commands;
 function render() {
   const q = pInput.value.toLowerCase();
-  shown = commands.filter((c) => c.label.includes(q));
+  shown = commands.filter((c) => c.label.toLowerCase().includes(q));
   active = Math.min(active, Math.max(shown.length - 1, 0));
   pList.innerHTML = "";
   shown.forEach((c, i) => {
