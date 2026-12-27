@@ -120,6 +120,8 @@ main { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
 .vcard.feature { grid-column: 1 / -1; }
 .vwrap { position: relative; aspect-ratio: 16 / 9; background: #000; overflow: hidden; }
 .vwrap video { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .6s ease; }
+.vcard.portrait .vwrap { background: #0a090f; }
+.vcard.portrait video { object-fit: contain; }
 .vcard:hover video { transform: scale(1.02); }
 .play {
   position: absolute; right: 14px; bottom: 14px;
